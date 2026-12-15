@@ -1,3 +1,10 @@
+---
+title: "Sermon 14 — The Lord Our Righteousness"
+linkTitle: "Sermon 14"
+description: "The Lord our Righteousness. (Jeremiah 23:6) — A sermon by George Whitefield."
+weight: 14
+---
+
 # Sermon 14 | The Lord Our Righteousness
 
 > The Lord our Righteousness.  
