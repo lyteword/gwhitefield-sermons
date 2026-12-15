@@ -1,3 +1,10 @@
+---
+title: "Sermon 28 — Directions How to Hear Sermons"
+linkTitle: "Sermon 28"
+description: "Take heed, therefore, how ye hear. (Luke 8:18) — A sermon by George Whitefield."
+weight: 28
+---
+
 # Sermon 28 | Directions How to Hear Sermons
 
 > Take heed, therefore, how ye hear.  
