@@ -1,3 +1,10 @@
+---
+title: "Sermon 36 — The Marriage of Cana"
+linkTitle: "Sermon 36"
+description: "This beginning of miracles did Jesus in Cana of Galilee, and manifested forth his glory; and his disciples believed on him. (John 2:11) — A sermon by George Whitefield."
+weight: 36
+---
+
 # Sermon 36 | The Marriage of Cana
 
 > This beginning of miracles did Jesus in Cana of Galilee, and manifested forth his glory; and his disciples believed on him.  
