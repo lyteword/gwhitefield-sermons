@@ -1,3 +1,10 @@
+---
+title: "Sermon 11 — The Benefits of an Early Piety"
+linkTitle: "Sermon 11"
+description: "Remember now thy Creator in the days of thy youth. (Ecclesiastes 12:1) — A sermon by George Whitefield."
+weight: 11
+---
+
 # Sermon 11 | The Benefits of an Early Piety
 
 > Remember now thy Creator in the days of thy youth.  
