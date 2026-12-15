@@ -1,3 +1,10 @@
+---
+title: "Sermon 40 — The Holy Spirit Convincing the World of Sin, Righteousness, and Judgment"
+linkTitle: "Sermon 40"
+description: "And when he is come, he will reprove the world of sin, and of righteousness, and of judgment. (John 16:8) — A sermon by George Whitefield."
+weight: 40
+---
+
 # Sermon 40 | The Holy Spirit Convincing the World of Sin, Righteousness, and Judgment
 
 > And when he is come, he will reprove the world of sin, and of righteousness, and of judgment.  
