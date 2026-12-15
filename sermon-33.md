@@ -1,3 +1,10 @@
+---
+title: "Sermon 33 — The Gospel Supper"
+linkTitle: "Sermon 33"
+description: "And the servant said, Lord, it is done as thou hast commanded, and yet there is room. And the lord said unto the servant, Go out into the high-ways... (Luke 14:22–24) — A sermon by George Whitefield."
+weight: 33
+---
+
 # Sermon 33 | The Gospel Supper
 
 > And the servant said, Lord, it is done as thou hast commanded, and yet there is room. And the lord said unto the servant, Go out into the high-ways, and hedges, and compel them to come in, that my house may be filled. For I say unto you, that none of those men which were bidden, shall taste of my supper.  
