@@ -1,3 +1,10 @@
+---
+title: "Sermon 3 — Abraham's Offering Up His Son Isaac"
+linkTitle: "Sermon 3"
+description: "And he said, Lay not thine hand upon the lad, neither do thou any thing unto him, for now I know that thou fearest God, seeing thou hast not withheld... (Genesis 22:12) — A sermon by George Whitefield."
+weight: 3
+---
+
 # Sermon 3 | Abraham's Offering Up His Son Isaac
 
 > And he said, Lay not thine hand upon the lad, neither do thou any thing unto him, for now I know that thou fearest God, seeing thou hast not withheld thy Son, thine only Son from me.[^1]  
