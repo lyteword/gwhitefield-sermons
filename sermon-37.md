@@ -1,3 +1,10 @@
+---
+title: "Sermon 37 — The Duty of Searching the Scriptures"
+linkTitle: "Sermon 37"
+description: "Search the Scriptures. (John 5:39) — A sermon by George Whitefield."
+weight: 37
+---
+
 # Sermon 37 | The Duty of Searching the Scriptures
 
 > Search the Scriptures.  
