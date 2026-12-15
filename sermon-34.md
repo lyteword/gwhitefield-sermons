@@ -1,3 +1,10 @@
+---
+title: "Sermon 34 — The Pharisee and Publican"
+linkTitle: "Sermon 34"
+description: "I tell you, this man went down to his house justified rather than the other: For every one that exalteth himself, shall be abased; and he that... (Luke 18:14) — A sermon by George Whitefield."
+weight: 34
+---
+
 # Sermon 34 | The Pharisee and Publican
 
 > I tell you, this man went down to his house justified rather than the other: For every one that exalteth himself, shall be abased; and he that humbleth himself, shall be exalted.  
