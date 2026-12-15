@@ -1,3 +1,10 @@
+---
+title: "Sermon 48 — Satan's Devices"
+linkTitle: "Sermon 48"
+description: "Lest Satan should get an advantage of us: for we are not ignorant of his devices. (2 Corinthians 2:11) — A sermon by George Whitefield."
+weight: 48
+---
+
 # Sermon 48 | Satan's Devices
 
 > Lest Satan should get an advantage of us: for we are not ignorant of his devices.  
