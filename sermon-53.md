@@ -1,3 +1,10 @@
+---
+title: "Sermon 53 — The Power of Christ's Resurrection"
+linkTitle: "Sermon 53"
+description: "That I may know Him, and the power of his resurrection. (Philippians 3:10) — A sermon by George Whitefield."
+weight: 53
+---
+
 # Sermon 53 | The Power of Christ's Resurrection
 
 > That I may know Him, and the power of his resurrection.  

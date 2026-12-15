@@ -1,3 +1,10 @@
+---
+title: "Sermon 16 — The Observation of the Birth of Christ, the Duty of All Christians; Or the True Way of Keeping Christmas"
+linkTitle: "Sermon 16"
+description: "And she shall bring forth a Son, and then shalt call his Name Jesus: For he shall save his People from their Sins. (Matthew 1:21) — A sermon by George Whitefield."
+weight: 16
+---
+
 # Sermon 16 | The Observation of the Birth of Christ, the Duty of All Christians; Or the True Way of Keeping Christmas
 
 > And she shall bring forth a Son, and then shalt call his Name Jesus: For he shall save his People from their Sins.  

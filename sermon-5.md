@@ -1,3 +1,10 @@
+---
+title: "Sermon 5 — Christ the Best Husband: Or an Earnest Invitation to Young Women to Come and See Christ"
+linkTitle: "Sermon 5"
+description: "Hearken, O daughter, and consider, and incline thine ear: Forget also thine own people, and thy father's house: So shall the King greatly desire thy... (Psalm 14:10-11) — A sermon by George Whitefield."
+weight: 5
+---
+
 # Sermon 5 | Christ the Best Husband: Or an Earnest Invitation to Young Women to Come and See Christ[^1]
 
 > Hearken, O daughter, and consider, and incline thine ear: Forget also thine own people, and thy father's house: So shall the King greatly desire thy beauty, for he is thy Lord, and worship thou him.  

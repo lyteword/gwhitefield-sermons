@@ -1,3 +1,10 @@
+---
+title: "Sermon 56 — An Exhortation to the People of God Not to Be Discouraged in Their Way, by the Scoffs and Contempt of Wicked Men"
+linkTitle: "Sermon 56"
+description: "There remaineth therefore a rest to the people of God. (Hebrews 4:9) — A sermon by George Whitefield."
+weight: 56
+---
+
 # Sermon 56 | An Exhortation to the People of God Not to Be Discouraged in Their Way, by the Scoffs and Contempt of Wicked Men
 
 > There remaineth therefore a rest to the people of God.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 23 — Marks of a True Conversion"
+linkTitle: "Sermon 23"
+description: "Verily, I say unto you, except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven. (Matthew 18:3) — A sermon by George Whitefield."
+weight: 23
+---
+
 # Sermon 23 | Marks of a True Conversion
 
 > Verily, I say unto you, except ye be converted, and become as little children, ye shall not enter into the kingdom of heaven.  

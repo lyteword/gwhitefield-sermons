@@ -1,3 +1,10 @@
+---
+title: "Sermon 46 — Of Justification by Christ"
+linkTitle: "Sermon 46"
+description: "But ye are washed, but ye are sanctified, but ye are justified, in the name of our Lord Jesus Christ, and by the Spirit of our God. (1 Corinthians 6:11) — A sermon by George Whitefield."
+weight: 46
+---
+
 # Sermon 46 | Of Justification by Christ
 
 > But ye are washed, but ye are sanctified, but ye are justified, in the name of our Lord Jesus Christ, and by the Spirit of our God.  

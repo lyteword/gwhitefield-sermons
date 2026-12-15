@@ -1,3 +1,10 @@
+---
+title: "Sermon 45 — The Knowledge of Jesus Christ the Best Knowledge"
+linkTitle: "Sermon 45"
+description: "For I determined not to know any thing among you, save Jesus Christ, and him crucified. (1 Corinthians 2:2) — A sermon by George Whitefield."
+weight: 45
+---
+
 # Sermon 45 | The Knowledge of Jesus Christ the Best Knowledge
 
 > For I determined not to know any thing among you, save Jesus Christ, and him crucified.  

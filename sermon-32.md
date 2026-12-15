@@ -1,3 +1,10 @@
+---
+title: "Sermon 32 — A Penitent Heart, the Best New Year's Gift"
+linkTitle: "Sermon 32"
+description: "Except ye repent, ye shall all likewise perish. (Luke 13:3) — A sermon by George Whitefield."
+weight: 32
+---
+
 # Sermon 32 | A Penitent Heart, the Best New Year's Gift
 
 > Except ye repent, ye shall all likewise perish.  

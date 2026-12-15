@@ -1,3 +1,10 @@
+---
+title: "Sermon 57 — Preached Before the Governor, and Council, and the House of Assembly, in Georgia, on January 28, 1770"
+linkTitle: "Sermon 57"
+description: "For who hath despised the Day of small things? (Zech. 4:10) — A sermon by George Whitefield."
+weight: 57
+---
+
 # Sermon 57 | Preached Before the Governor, and Council, and the House of Assembly, in Georgia, on January 28, 1770
 
 > For who hath despised the Day of small things?  

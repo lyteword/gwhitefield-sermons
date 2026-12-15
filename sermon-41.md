@@ -1,3 +1,10 @@
+---
+title: "Sermon 41 — Saul's Conversion"
+linkTitle: "Sermon 41"
+description: "But Saul increased the more in strength, and confounded the Jews which dwelt at Damascus, proving that this is very Christ. (Acts 9:22) — A sermon by George Whitefield."
+weight: 41
+---
+
 # Sermon 41 | Saul's Conversion
 
 > But Saul increased the more in strength, and confounded the Jews which dwelt at Damascus, proving that this is very Christ.  

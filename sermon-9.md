@@ -1,3 +1,10 @@
+---
+title: "Sermon 9 — The Folly and Danger of Being Not Righteous Enough"
+linkTitle: "Sermon 9"
+description: "Be not righteous overmuch, neither make thyself over- wise: why shouldst thou destroy thyself? (Ecclesiastes 7:16) — A sermon by George Whitefield."
+weight: 9
+---
+
 # Sermon 9 | The Folly and Danger of Being Not Righteous Enough
 
 > Be not righteous overmuch, neither make thyself over- wise: why shouldst thou destroy thyself?  

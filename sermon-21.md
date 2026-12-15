@@ -1,3 +1,10 @@
+---
+title: "Sermon 21 — Christ the Only Rest for the Weary and Heavy-Laden"
+linkTitle: "Sermon 21"
+description: "Come unto me, all ye that are weary and heavy laden, and I will give you rest. (Matthew 11:28) — A sermon by George Whitefield."
+weight: 21
+---
+
 # Sermon 21 | Christ the Only Rest for the Weary and Heavy-Laden
 
 > Come unto me, all ye that are weary and heavy laden, and I will give you rest.  

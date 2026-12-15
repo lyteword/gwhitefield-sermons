@@ -1,3 +1,10 @@
+---
+title: "Sermon 2 — Walking with God"
+linkTitle: "Sermon 2"
+description: "And Enoch walked with God: and he was not; for God took him. (Genesis 5:24) — A sermon by George Whitefield."
+weight: 2
+---
+
 # Sermon 2 | Walking with God
 
 > And Enoch walked with God: and he was not; for God took him.  

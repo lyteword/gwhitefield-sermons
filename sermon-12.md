@@ -1,3 +1,10 @@
+---
+title: "Sermon 12 — Christ the Believer's Husband"
+linkTitle: "Sermon 12"
+description: "For thy Maker is thy Husband. (Isaiah 54:5) — A sermon by George Whitefield."
+weight: 12
+---
+
 # Sermon 12 | Christ the Believer's Husband
 
 > For thy Maker is thy Husband.  

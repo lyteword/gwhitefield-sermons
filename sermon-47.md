@@ -1,3 +1,10 @@
+---
+title: "Sermon 47 — The Great Duty of Charity Recommended"
+linkTitle: "Sermon 47"
+description: "Charity never faileth. (1 Corinthians 13:8) — A sermon by George Whitefield."
+weight: 47
+---
+
 # Sermon 47 | The Great Duty of Charity Recommended
 
 > Charity never faileth.  

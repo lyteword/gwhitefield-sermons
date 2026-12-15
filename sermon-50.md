@@ -1,3 +1,10 @@
+---
+title: "Sermon 50 — Christians, Temples of the Living God"
+linkTitle: "Sermon 50"
+description: "Ye are the temple of the living God. (2 Corinthians 6:16) — A sermon by George Whitefield."
+weight: 50
+---
+
 # Sermon 50 | Christians, Temples of the Living God
 
 > Ye are the temple of the living God.  

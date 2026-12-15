@@ -1,3 +1,10 @@
+---
+title: "Sermon 43 — The Almost Christian"
+linkTitle: "Sermon 43"
+description: "Almost thou persuadest me to be a Christian. (Acts 26:28) — A sermon by George Whitefield."
+weight: 43
+---
+
 # Sermon 43 | The Almost Christian
 
 > Almost thou persuadest me to be a Christian.  

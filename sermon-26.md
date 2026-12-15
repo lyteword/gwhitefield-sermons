@@ -1,3 +1,10 @@
+---
+title: "Sermon 26 — The Eternity of Hell-Torments"
+linkTitle: "Sermon 26"
+description: "These shall go away into everlasting punishment. (Matthew 25:46) — A sermon by George Whitefield."
+weight: 26
+---
+
 # Sermon 26 | The Eternity of Hell-Torments
 
 > These shall go away into everlasting punishment.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 54 — Intercession Every Christian's Duty"
+linkTitle: "Sermon 54"
+description: "Brethren, pray for us. (1 Thessalonians 5:25) — A sermon by George Whitefield."
+weight: 54
+---
+
 # Sermon 54 | Intercession Every Christian's Duty
 
 > Brethren, pray for us.  

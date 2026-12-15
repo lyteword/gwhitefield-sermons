@@ -1,3 +1,10 @@
+---
+title: "Sermon 24 — What Think Ye of Christ?"
+linkTitle: "Sermon 24"
+description: "What think ye of Christ? (Matthew 22:42) — A sermon by George Whitefield."
+weight: 24
+---
+
 # Sermon 24 | What Think Ye of Christ?
 
 > What think ye of Christ?  

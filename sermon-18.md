@@ -1,3 +1,10 @@
+---
+title: "Sermon 18 — The Heinous Sin of Profane Cursing and Swearing"
+linkTitle: "Sermon 18"
+description: "But I say unto you, Swear not at all. (Matthew 5:34) — A sermon by George Whitefield."
+weight: 18
+---
+
 # Sermon 18 | The Heinous Sin of Profane Cursing and Swearing
 
 > But I say unto you, Swear not at all.  

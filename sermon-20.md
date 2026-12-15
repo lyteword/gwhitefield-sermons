@@ -1,3 +1,10 @@
+---
+title: "Sermon 20 — Worldly Business No Plea for the Neglect of Religion"
+linkTitle: "Sermon 20"
+description: "Let the dead bury their dead. (Matthew 8:22) — A sermon by George Whitefield."
+weight: 20
+---
+
 # Sermon 20 | Worldly Business No Plea for the Neglect of Religion
 
 > Let the dead bury their dead.  

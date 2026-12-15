@@ -1,3 +1,10 @@
+---
+title: "Sermon 6 — Britain's Mercies, and Britain's Duty"
+linkTitle: "Sermon 6"
+description: "That they might observe his statutes and keep his laws. (Psalm 55:45) — A sermon by George Whitefield."
+weight: 6
+---
+
 # Sermon 6 | Britain's Mercies, and Britain's Duty[^1]
 
 > That they might observe his statutes and keep his laws.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 39 — The Resurrection of Lazarus"
+linkTitle: "Sermon 39"
+description: "And when he thus had spoken, he cried with a loud voice, Lazarus, come forth. And he that was dead came forth, bound hand and foot with grave... (John 11:43–44) — A sermon by George Whitefield."
+weight: 39
+---
+
 # Sermon 39 | The Resurrection of Lazarus
 
 > And when he thus had spoken, he cried with a loud voice, Lazarus, come forth. And he that was dead came forth, bound hand and foot with grave clothes: and his face was bound about with a napkin. Jesus saith unto them, Loose him, and let him go.  

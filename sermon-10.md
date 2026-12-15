@@ -1,3 +1,10 @@
+---
+title: "Sermon 10 — A Preservative Against Unsettled Notions, and Want of Principles, in Regard to Righteousness and Christian Perfection"
+linkTitle: "Sermon 10"
+description: "Be not righteous over much; neither make thyself over wise: why shouldest thou destroy thyself? (Ecclesiastes 7:16) — A sermon by George Whitefield."
+weight: 10
+---
+
 # Sermon 10 | A Preservative Against Unsettled Notions, and Want of Principles, in Regard to Righteousness and Christian Perfection[^1]
 
 > Be not righteous over much; neither make thyself over wise: why shouldest thou destroy thyself?  

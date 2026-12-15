@@ -1,3 +1,10 @@
+---
+title: "Sermon 25 — The Wise and Foolish Virgins"
+linkTitle: "Sermon 25"
+description: "Watch therefore, for ye know neither the day nor the hour in which the Son of man cometh. (Matthew 25:13) — A sermon by George Whitefield."
+weight: 25
+---
+
 # Sermon 25 | The Wise and Foolish Virgins
 
 > Watch therefore, for ye know neither the day nor the hour in which the Son of man cometh.  

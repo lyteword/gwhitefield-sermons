@@ -1,3 +1,10 @@
+---
+title: "Sermon 59 — The Good Shepherd: A Farewell Sermon"
+linkTitle: "Sermon 59"
+description: "My sheep hear my voice, and I know them, and they follow me. And I give unto them eternal life, and they shall never perish, neither shall any pluck... (John 10:27–28) — A sermon by George Whitefield."
+weight: 59
+---
+
 # Sermon 59 | The Good Shepherd: A Farewell Sermon[^1]
 
 > My sheep hear my voice, and I know them, and they follow me. And I give unto them eternal life, and they shall never perish, neither shall any pluck them out of my hand.  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 15 — The Righteousness of Christ, an Everlasting Righteousness"
+linkTitle: "Sermon 15"
+description: "And to bring everlasting Righteousness. (Daniel 9:24) — A sermon by George Whitefield."
+weight: 15
+---
+
 # Sermon 15 | The Righteousness of Christ, an Everlasting Righteousness
 
 > And to bring everlasting Righteousness.  

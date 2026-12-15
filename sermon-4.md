@@ -1,3 +1,10 @@
+---
+title: "Sermon 4 — The Great Duty of Family Religion"
+linkTitle: "Sermon 4"
+description: "As for me and my house, we will serve the Lord. (Joshua 24:15) — A sermon by George Whitefield."
+weight: 4
+---
+
 # Sermon 4 | The Great Duty of Family Religion
 
 > As for me and my house, we will serve the Lord.  

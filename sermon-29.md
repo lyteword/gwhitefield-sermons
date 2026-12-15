@@ -1,3 +1,10 @@
+---
+title: "Sermon 29 — The Extent and Reasonableness of Self-Denial"
+linkTitle: "Sermon 29"
+description: "And he said unto them all, if any man will come after me, let him deny himself. (Luke 9:23) — A sermon by George Whitefield."
+weight: 29
+---
+
 # Sermon 29 | The Extent and Reasonableness of Self-Denial
 
 > And he said unto them all, if any man will come after me, let him deny himself.  

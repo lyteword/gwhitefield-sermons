@@ -1,3 +1,10 @@
+---
+title: "Sermon 44 — Christ, the Believer's Wisdom, Righteousness, Sanctification and Redemption"
+linkTitle: "Sermon 44"
+description: "But of him are ye in Christ Jesus, who of God is made unto us wisdom, and righteousness, and sanctification, and redemption. (1 Corinthians 1:30) — A sermon by George Whitefield."
+weight: 44
+---
+
 # Sermon 44 | Christ, the Believer's Wisdom, Righteousness, Sanctification and Redemption
 
 > But of him are ye in Christ Jesus, who of God is made unto us wisdom, and righteousness, and sanctification, and redemption.  

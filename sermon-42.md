@@ -1,3 +1,10 @@
+---
+title: "Sermon 42 — Marks of Having Received the Holy Ghost"
+linkTitle: "Sermon 42"
+description: "Have ye received the Holy Ghost since ye believed? (Acts 19:2) — A sermon by George Whitefield."
+weight: 42
+---
+
 # Sermon 42 | Marks of Having Received the Holy Ghost
 
 > Have ye received the Holy Ghost since ye believed?  

@@ -1,3 +1,10 @@
+---
+title: "Sermon 27 — Blind Bartimeus"
+linkTitle: "Sermon 27"
+description: "And Jesus said unto him, Go thy way; thy faith hath made thee whole. And immediately he received his sight, and followed Jesus in the way. (Mark 10:52) — A sermon by George Whitefield."
+weight: 27
+---
+
 # Sermon 27 | Blind Bartimeus
 
 > And Jesus said unto him, Go thy way; thy faith hath made thee whole. And immediately he received his sight, and followed Jesus in the way.  

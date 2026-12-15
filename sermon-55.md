@@ -1,3 +1,10 @@
+---
+title: "Sermon 55 — Persecution Every Christian's Lot"
+linkTitle: "Sermon 55"
+description: "Yea, and all that will live godly in Christ Jesus shall suffer persecution. (2 Timothy 3:12) — A sermon by George Whitefield."
+weight: 55
+---
+
 # Sermon 55 | Persecution Every Christian's Lot
 
 > Yea, and all that will live godly in Christ Jesus shall suffer persecution.  
