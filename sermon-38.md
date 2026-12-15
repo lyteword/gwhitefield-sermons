@@ -1,3 +1,10 @@
+---
+title: "Sermon 38 — The Indwelling of the Spirit, the Common Privilege of All Believers"
+linkTitle: "Sermon 38"
+description: "In the last day, that great [day] of the feast, Jesus stood and cried, saying, If any man thirst, let him come unto me, and drink. He that believeth... (John 7:37–39) — A sermon by George Whitefield."
+weight: 38
+---
+
 # Sermon 38 | The Indwelling of the Spirit, the Common Privilege of All Believers
 
 > In the last day, that great [day] of the feast, Jesus stood and cried, saying, If any man thirst, let him come unto me, and drink. He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water. (But this spake he of the Spirit, which they that believe on him should receive.  
