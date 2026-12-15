@@ -1,3 +1,10 @@
+---
+title: "Sermon 58 — The Method of Grace"
+linkTitle: "Sermon 58"
+description: "They have healed also the hurt of the daughter of my people slightly, saying, Peace, peace, when there is no peace. (Jeremiah 6:14) — A sermon by George Whitefield."
+weight: 58
+---
+
 # Sermon 58 | The Method of Grace
 
 > They have healed also the hurt of the daughter of my people slightly, saying, Peace, peace, when there is no peace.  
