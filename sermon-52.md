@@ -1,3 +1,10 @@
+---
+title: "Sermon 52 — The Heinous Sin of Drunkenness"
+linkTitle: "Sermon 52"
+description: "Be not drunk with Wine, wherein is Excess; but be filled with the Spirit. (Ephesians 5:18) — A sermon by George Whitefield."
+weight: 52
+---
+
 # Sermon 52 | The Heinous Sin of Drunkenness
 
 > Be not drunk with Wine, wherein is Excess; but be filled with the Spirit.  
