@@ -1,3 +1,10 @@
+---
+title: "Sermon 7 — Thankfulness for Mercies Received, a Necessary Duty"
+linkTitle: "Sermon 7"
+description: "Then are they glad because they be quiet; so he bringeth them unto their desired haven. Oh that men would praise the Lord for his goodness, and for... (Psalm 107:30–31) — A sermon by George Whitefield."
+weight: 7
+---
+
 # Sermon 7 | Thankfulness for Mercies Received, a Necessary Duty
 
 > Then are they glad because they be quiet; so he bringeth them unto their desired haven. Oh that men would praise the Lord for his goodness, and for his wonderful works to the children of men!  
