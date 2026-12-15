@@ -1,3 +1,10 @@
+---
+title: "Sermon 31 — The Care of the Soul Urged as the One Thing Needful"
+linkTitle: "Sermon 31"
+description: "But one thing is needful. (Luke 10:42) — A sermon by George Whitefield."
+weight: 31
+---
+
 # Sermon 31 | The Care of the Soul Urged as the One Thing Needful
 
 > But one thing is needful.  
