@@ -1,3 +1,10 @@
+---
+title: "Sermon 1 — The Seed of the Woman, and the Seed of the Serpent"
+linkTitle: "Sermon 1"
+description: "And I will put Enmity between thee and the Woman, and between thy Seed and her Seed, it shall bruise thy Head, and thou shalt bruise his Heel. (Genesis 3:15) — A sermon by George Whitefield."
+weight: 1
+---
+
 # Sermon 1 | The Seed of the Woman, and the Seed of the Serpent
 
 > And I will put Enmity between thee and the Woman, and between thy Seed and her Seed, it shall bruise thy Head, and thou shalt bruise his Heel.  
