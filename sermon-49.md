@@ -1,3 +1,10 @@
+---
+title: "Sermon 49 — On Regeneration"
+linkTitle: "Sermon 49"
+description: "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new. (2 Corinthians 5:17) — A sermon by George Whitefield."
+weight: 49
+---
+
 # Sermon 49 | On Regeneration
 
 > Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.  
