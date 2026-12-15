@@ -1,3 +1,10 @@
+---
+title: "Sermon 35 — The Conversion of Zaccheus"
+linkTitle: "Sermon 35"
+description: "And Jesus said unto him, This day is salvation come to this house; forasmuch as he also is the Son of Abraham. For the Son of man is come to seek and... (Luke 19:9–10) — A sermon by George Whitefield."
+weight: 35
+---
+
 # Sermon 35 | The Conversion of Zaccheus
 
 > And Jesus said unto him, This day is salvation come to this house; forasmuch as he also is the Son of Abraham. For the Son of man is come to seek and to save that which was lost.  
