@@ -1,3 +1,10 @@
+---
+title: "Sermon 51 — Christ the Only Preservative Against a Reprobate Spirit"
+linkTitle: "Sermon 51"
+description: "Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates? (2 Corinthians 13:5) — A sermon by George Whitefield."
+weight: 51
+---
+
 # Sermon 51 | Christ the Only Preservative Against a Reprobate Spirit
 
 > Know ye not your own selves, how that Jesus Christ is in you, except ye be reprobates?  
