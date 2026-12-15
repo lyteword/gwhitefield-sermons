@@ -1,3 +1,10 @@
+---
+title: "Sermon 8 — The Necessity and Benefits of Religious Society"
+linkTitle: "Sermon 8"
+description: "Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow: but woe be to him that... (Eccles. 4:9–12) — A sermon by George Whitefield."
+weight: 8
+---
+
 # Sermon 8 | The Necessity and Benefits of Religious Society
 
 > Two are better than one, because they have a good reward for their labor. For if they fall, the one will lift up his fellow: but woe be to him that is alone when he falleth; for he hath not another to help him up. Again, if two lie together, then they have heat; but how can one be warm alone? And if one prevail against him, two shall withstand him; and a threefold cord is not quickly broken.  
