@@ -104,6 +104,6 @@ None of us, as I before told you, can boast of having attained the summit of per
 
 Walk not then, brethren, according to the ways of the world: but be followers of Christ together with me. And if any, even an angel of light, should presume to teach you any other gospel than that which I have here taught you, let him be accursed. “For you will find many walking, like such of whom I have told you already, and now tell you weeping, that they are the enemies of the cross of Christ: whose end is destruction, whose God is their belly: and whose glory is in their shame, for they mind worldly things. But your conversation is in heaven, from whence also you look for the Savior, the Lord Jesus Christ: who shall change your vile bodies, that they may be fashioned like unto his glorious body, according to the working whereby he is able to subdue even all things unto himself,” even the stubborn heart of our perverse adversary.
 
-Which God of his infinite mercy grant, &c.
+Which God of his infinite mercy grant, etc.
 
 [^1]: Being a More Particular Answer to Doctor Trapp's Four Sermons Upon the Same Text
