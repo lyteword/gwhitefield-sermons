@@ -12,7 +12,7 @@ weight: 8
 
 Among the many reasons assignable for the sad decay of true Christianity, perhaps the neglecting to assemble ourselves together, in religious societies, may not be one of the least. That I may therefore do my endeavor towards promoting so excellent a means of piety, I have selected a passage of scripture drawn from the experience of the wisest of men, which being a little enlarged on and illustrated, will fully answer my present design; being to show, in the best manner I can, the necessity and benefits of society in general, and of religious society in particular.
 
-“Two are better than one, &c.”
+“Two are better than one, etc.”
 
 From which words I shall take occasion to prove,
 
