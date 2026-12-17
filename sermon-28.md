@@ -110,4 +110,4 @@ But fear not, you little flock, who with meekness receive the ingrafted word, an
 
 But still take heed how you hear: for upon your improving the grace you have, more shall be given, and you shall have abundance. “He is faithful that he promised, who also will do it.” Nay, God from out of Zion, shall so bless you, that every sermon you hear shall communicate to you a fresh supply of spiritual knowledge. The word of God shall dwell in you richly; you shall go on from strength to strength, from one degree of grace unto another, till being grown up to be perfect men in Christ Jesus, and filled with all the fullness of God, you shall be translated by death to see him as he is, and to sing praises before his throne with angels and archangels, cherubim and seraphim, and the general assembly of the first- born, whose names are written in heaven, for ever and ever.
 
-Which God, &c.
+Which God, etc.
