@@ -14,17 +14,17 @@ The great and important duty which is incumbent on Christians, is to guard again
 
 These words are part of the prayer which Christ taught his disciples; and I shall, therefore, make no doubt, but that you all believe them to be true, since they are spoken by one who cannot lie. I shall,
 
-I. Show you who it is that tempts you.
+1\. Show you who it is that tempts you.
 
-II. Shall show, my brethren, why he tempts you.
+2\. Shall show, my brethren, why he tempts you.
 
-III. Mention some of the ways and means he makes use of, to draw you over to his temptations.
+3\. Mention some of the ways and means he makes use of, to draw you over to his temptations.
 
-IV. Let you see how earnest you ought to be to the Lord, that he may preserve you from being led into temptation.
+4\. Let you see how earnest you ought to be to the Lord, that he may preserve you from being led into temptation.
 
-V. I shall make some application by way of entreaty unto you, to come unto Christ, that he, my brethren, may deliver you from being tempted.
+5\. I shall make some application by way of entreaty unto you, to come unto Christ, that he, my brethren, may deliver you from being tempted.
 
-I. *First*, We are to consider who it is that tempts us.
+1\. *First*, We are to consider who it is that tempts us.
 
 And the tempter is Satan, the prince of the power of the air, he that now ruleth in the children of disobedience; he is an enemy to God and goodness, he is a hater of all truth. Why else did he slander God in paradise? Why did he tell Eve, “You shall not surely die?” He is full of malice, envy, and revenge; for what reasons else could induce him to molest innocent man in paradise? The person that tempts ye, my brethren, is remarkable for his subtlety; for having not power given him from above, he is obliged to wait for opportunities to betray us, and to catch us by guile; he, therefore, made use of the serpent to tempt our first parents; and to lie in wait to deceive, is another part of his character. And though this character is given of the devil, if we were to examine our own hearts, we should find many of the tempter's characters legible in us.
 
@@ -38,7 +38,7 @@ This is giving the tempter great room to come in with his temptation; he may pre
 
 Thus, my brethren, you may see who it is that tempts us. But
 
-II. Why he tempts you, is the second thing I am to show you.
+2\. Why he tempts you, is the second thing I am to show you.
 
 It is out of envy to you, and to the Lord Jesus Christ, he endeavors to keep you from closing with Jesus; and if he can but keep you from laying hold by faith on Christ, he knows he has you safe enough; and the more temptations you are under, and according to their nature and greatness, you are more hurried in your minds; and the more unsettled your thoughts and affections are, the more apt you are to conclude, that if you were to go to Christ, at present, in all that hurry of mind, he would not receive you; but this is a policy of the tempter, to make you have low and dishonorable thoughts of the blessed Jesus; and so by degrees he works upon your minds, that you are careless and indifferent about Christ. This, this, my brethren, is the design of the tempter. Nothing will please him more, than to see you ruined and lost forever. He tempts you for that end, that you may lose your interest in Jesus Christ, and that you may dwell with him and apostate spirits to all eternity. He knows that Jesus Christ died for sinners, yet he would fain keep souls from seeking to this city of refuge for shelter, and from going to Gilead for the true balm.
 
@@ -46,7 +46,7 @@ It is he that rules in thy heart, O scoffer, O Pharisee; the devil reigns there,
 
 But, my dear brethren, do not deceive yourselves, God is not to be mocked. You are only ruining yourselves for time and eternity. You pray, “lead us not into temptation,” when you are tempting the devil to come and tempt you.
 
-III. I shall now point out some of the ways and means, he makes use of to draw you to himself.
+3\. I shall now point out some of the ways and means, he makes use of to draw you to himself.
 
 But this is a field so large, and I have but just begun to be a soldier of Jesus Christ, that I cannot name many unto you. I shall therefore be very short on this head.
 
@@ -56,7 +56,7 @@ But this is a field so large, and I have but just begun to be a soldier of Jesus
 
 And very often, when the people of God are met to worship him, he sends his agents, the scoffers, to disturb them. We saw an instance of their rage just now; they would fain have disturb us; but the Lord was on our side, and so prevented all the attempts of wicked and designing men, to disturb and disquiet us. Lord Jesus, forgive them who are thus persecuting thy truth! Jesus, show them that they are fighting against thee, and that it is hard for them to kick against the pricks! These, my brethren, are some of the ways Satan takes, in is temptations, to bring you from Christ. Many more might be named; but these are sufficient, I hope, to keep you on your guard, against all that the enemy can do to hinder you from coming to Christ.
 
-IV. I come to show you, how earnest you ought to be with Jesus Christ, either not to suffer you to be led into temptations, or to preserve you under them.
+4\. I come to show you, how earnest you ought to be with Jesus Christ, either not to suffer you to be led into temptations, or to preserve you under them.
 
 And here, my dear brethren, let me beseech you to go to Jesus Christ; tell him, how you are assaulted by the evil one, who lies in wait for your souls; tell him, you are not able to master him, in your own strength; beg his assistance, and you shall find him ready to help you; ready to assist you, and to be your Guide, your Comforter, your Savior, your All; He will give you strength to resist the fiery darts of the devil; and, therefore, you can no where find one so proper to relieve you, as Jesus Christ; he knows what it is to be tempted; he was tempted by Satan in the wilderness, and he will give you the assistance of his Spirit, to resist the evil one, and then he will fly from you. In Christ Jesus you shall have the strength you stand in need of, the devil shall have no power; therefore fear not, for in the name of the Lord we shall overcome all our spiritual Amalekites. Let the devil and his agents rage, let them breathe out threatenings, yes, let them breathe out slaughters, yet we can rejoice in this, that Jesus Christ hath them in his power, they shall go no farther than he permits them; they may rage, they may rage horribly, but they can go no farther, until they have got more power from on high.
 
