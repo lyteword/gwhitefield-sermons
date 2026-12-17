@@ -26,7 +26,7 @@ From the words, my brethren, I have now read, I shall
 
 And here it will be necessary to consider who are not; and then, to consider who they are that are really so.
 
-1\. Those who think themselves good enough, and are pleased that they are not so bad as others, these are not weary or heavy laden.
+Those who think themselves good enough, and are pleased that they are not so bad as others, these are not weary or heavy laden.
 
 No, these Pharisees are not thus troubled; they laugh and jest at those who talk of feeling their sins, and think there is no occasion to make so much ado about religion: it is to be righteous over-much, and the means to destroy yourselves. They think if they do but mean well, and say their prayers, as they call them, it is sufficient: though they may say a prayer, yea, thousands of prayers, and all the while be only offering up the sacrifice of fools. They may call God, Father, every day, when it is only mocking of God, and offering up false fire unto him; and it would be just for him to serve them, as he did Nadab and Abihu, destroy them, cut them off from the face of the earth: but he is waiting to be gracious, and willing to try a little longer, whether you will bring forth any thing more than the leaven of an outward profession, which is not all that the Lord requires; no, he wants the heart; and unless you honor him with that, he does not regard your mouths, when the other is far from him. You may say over your prayers all your lives, and yet you may never pray over one: therefore, while you flatter yourselves you are good enough, and that you are in a state of salvation, you are only deceiving you own souls, and hastening on your own destruction. Come unto him, not as being good enough, but as vile sinners, as poor, and blind, and naked, and miserable, and then Jesus will have compassion.
 
@@ -38,7 +38,7 @@ Ye Pharisees, who are going about to establish your own righteousness; you, who 
 
 However you may think of hell, indeed it is not a painted fire; it is not an imagination to keep people in awe: then, then you will feel the power of the almighty arm. If you will not lay hold on his golden scepter, he will break you with his iron rod. O ye Pharisees, who are now so good, so much better than others, how will ye stand before Christ, when dressed in his glory as judge? You Arians, may now despise his divinity; then you shall have a proof of it; he will show, that he has all power, and that he was no subordinate God; he will show you that he has all power in heaven and earth; that he was King of kings, and Lord of lords; that he was the mighty God, the everlasting Father; and this power that he has, he will exercise in preserving you to no other end, but to punish you forever. Thus you, who please yourselves with being good enough now, who are not weary and heavy laden with a sense of your sins here, will be weary and heavy laden with a sense of your punishment hereafter.
 
-2\. Those, my brethren, are not weary and heavy laden with a sense of their sins, who can delight themselves in the polite entertainments of the age, and follow the sinful diversion of life.
+Those, my brethren, are not weary and heavy laden with a sense of their sins, who can delight themselves in the polite entertainments of the age, and follow the sinful diversion of life.
 
 Now they can go to balls and assemblies, play-houses and horse-racing; they have no thought of their sins; they know not what it is to weep for sin, or humble themselves under the mighty hand of God; they can laugh away their sorrows, and sing away their cares, and drive away these melancholy thoughts: they are too polite to entertain any sad thoughts; the talk of death and judgment is irksome to them, because it damps their mirth; they could not endure to think of their sin and danger; they could not go to a play, and think of hell; they could not go quietly to a masquerade, and think of their danger; they could not go to a ball or an assembly in peace, if they thought of their sins.
 
@@ -56,11 +56,11 @@ Thus they are not weary and heavy laden with their sins, who can follow the poli
 
 *Secondly*, I am to show you what it is to be weary and heavy laden with sins. And
 
-1\. You may be said, my brethren, to be weary and heavy laden, when your sins are grievous unto you, and it is with grief and trouble you commit them.
+You may be said, my brethren, to be weary and heavy laden, when your sins are grievous unto you, and it is with grief and trouble you commit them.
 
 You, who are awakened unto a sense of your sins, who see how hateful they are to God, and how they lay you open to his wrath and indignation, and would willingly avoid them; who hate yourselves for committing them; when you are thus convinced of sin, when you see the terrors of the law, and are afraid of his judgments; then you may be said to be weary of your sins. And O how terrible do they appear when you are first awakened to a sense of them; when you see nothing but the wrath of God ready to fall upon you, and you are afraid of his judgments! O how heavy is your sin to you then! Then you feel the weight thereof, and that it is grievous to be born.
 
-2\. When you are obliged to cry out under the burden of your sins, and know not what to do for relief; when this is your case, you are weary of your sins. It does not consist in a weariness all of a sudden; no, it is the continual burden of your soul, it is your grief and concern that you cannot live without offending God, and sinning against him; and these sins are so many and so great, that you fear they will not be forgiven.
+When you are obliged to cry out under the burden of your sins, and know not what to do for relief; when this is your case, you are weary of your sins. It does not consist in a weariness all of a sudden; no, it is the continual burden of your soul, it is your grief and concern that you cannot live without offending God, and sinning against him; and these sins are so many and so great, that you fear they will not be forgiven.
 
 I come, *Secondly*, to show you what is meant by coming to Christ.
 
