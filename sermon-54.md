@@ -16,13 +16,13 @@ Some forget this duty of praying for others, because they seldom remember to pra
 
 Since these things are so, I shall from the words of the text (though originally intended to be more confined) endeavor, to show,
 
-I. *First*, That it is every Christian's duty to pray for others as well as for himself.
+1\. *First*, That it is every Christian's duty to pray for others as well as for himself.
 
-II. *Secondly*, Show, whom we ought to pray for, and in what manner we should do it. And,
+2\. *Secondly*, Show, whom we ought to pray for, and in what manner we should do it. And,
 
-III. *Thirdly*, I shall offer some motives to excite all Christians to abound in this great duty of intercession.
+3\. *Thirdly*, I shall offer some motives to excite all Christians to abound in this great duty of intercession.
 
-I. *First*, I shall endeavor to show, That it is every Christian's duty to pray for others, as well as for himself.
+1\. *First*, I shall endeavor to show, That it is every Christian's duty to pray for others, as well as for himself.
 
 Now *Prayer* is a duty founded on natural religion; the very heathens never neglected it, though many Christian heathens amongst us do: and it is so essential to Christianity, that you might as reasonably expect to find a living man without breath, as a true Christian without the spirit of prayer and supplication. Thus, no sooner was St. Paul converted, but “behold he prayeth,” saith the Lord Almighty. And thus will it be with every child of God, as soon as he becomes such: prayer being truly called, The natural cry of the new-born soul.
 
@@ -38,7 +38,7 @@ Our blessed Savior, as “he hath set us an example, that we should follow his s
 
 Intercession then is certainly a duty incumbent upon all Christians.
 
-II. Whom we are to intercede for, and how this duty is to be performed, comes next to be considered.
+2\. Whom we are to intercede for, and how this duty is to be performed, comes next to be considered.
 
 1\. And first, our intercession must be *Universal*. “I will, (says the apostle) that prayers, supplications and intercessions be made for all men.” For as God's mercy is over all his works, as Jesus Christ died to redeem a people out of all nations and languages; so we should pray, that “all men may come to the knowledge of the truth, and be saved.” Many precious promises are made in holy writ, that the gospel shall be published through the whole world, that “the earth shall be covered with the knowledge of the Lord, as the waters cover the sea:” and therefore it is our duty not to confine our petitions to our own nation, but to pray that all those nations, who now sit in darkness and in the shadow of death, may have the glorious gospel shine out upon them, as well as upon us. But you need not that any man should teach you this, since ye yourselves are taught of God, and of Jesus Christ himself, to pray, that his kingdom may come; part of the meaning of which petition is, that “God's ways may be known upon earth, and his saving health among all nations.”
 
@@ -66,7 +66,7 @@ And Oh! That all who hear me, would set apart some time every day for the due pe
 
 I shall now proceed,
 
-III. To show the advantages, and offer some considerations to excite you to the practice of daily intercession. And
+3\. To show the advantages, and offer some considerations to excite you to the practice of daily intercession. And
 
 1\. *First*, It will fill your hearts with love one to another. He that every day heartily intercedes at the throne of grace for all mankind, cannot but in a short time be filled with love and charity to all: and the frequent exercise of his love in this manner, will insensibly enlarge his heart, and make him partaker of that exceeding abundance of it which is in Christ Jesus our Lord! Envy, malice, revenge, and such like hellish tempers, can never long harbor in a gracious intercessor's breast; but he will be filled with joy, peace, meekness, long-suffering, and all other graces of the Holy Spirit. By frequently laying his neighbor's wants before God, he will be touched with a fellow-feeling of them; he will rejoice with those that do rejoice, and weep with those that weep. Every blessing bestowed on others, instead of exciting envy in him, will be looked on as an answer to his particular intercession, and fill his soul with joy unspeakable and full of glory.
 
