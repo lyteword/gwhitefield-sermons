@@ -14,11 +14,11 @@ When our Lord was pleased to take upon himself the form of a servant, and to go 
 
 The words, without considering them as they stand in relation to the context, contain an important truth, that persecution is the common lot of every godly man. This is a hard saying, How few can bear it? I trust God, in the following discourse, will enable me to make it good, by showing,
 
-I. What it is to live godly in Christ Jesus.
+1\. What it is to live godly in Christ Jesus.
 
-II. The different kinds of persecution to which they, who live godly, are exposed.
+2\. The different kinds of persecution to which they, who live godly, are exposed.
 
-III. Why it is, that godly men must expect to suffer persecution.
+3\. Why it is, that godly men must expect to suffer persecution.
 
 *Lastly*, We shall apply the whole.
 
