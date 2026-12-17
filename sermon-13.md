@@ -52,7 +52,7 @@ I am well aware, that some who pretend to own the validity of divine revelation,
 
 How God came to suffer man to fall? how long man stood before he fell? And how the corruption contracted by the fall, is propagated to every individual of his species are questions of such an abstruse and critical nature, that should I undertake to answer them, would be only gratifying a sinful curiosity, and tempting you, as Satan tempted dour first parents, to eat forbidden fruit. It will much better answer the design of this present discourse, which is practical, to pass on
 
-II. To the next thing proposed, and point out to you the absolute necessity there is of this fallen nature's being renewed.
+2\. To the next thing proposed, and point out to you the absolute necessity there is of this fallen nature's being renewed.
 
 This I have had all along in my eye, and on account of this, have purposely been so explicit on the first general head: for has Archimedes once said, “Give me a place where I may fix my foot, and I will move the world;” so without the least imputation of arrogance, with which, perhaps, he was justly chargeable, we may venture to say, grant the foregoing doctrine to be true, and then deny the necessity of man's being renewed who can.
 
