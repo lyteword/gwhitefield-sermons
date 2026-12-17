@@ -88,4 +88,4 @@ And as for you, O my brethren, who desire to choose Christ for you Lord, and to 
 
 And now let me address all of you, high and low, rich and poor, one with another, to accept of mercy and grace while it is offered to you; Now is the accepted time, now is the day of salvation; and will you not accept it, now it is offered unto you? Do not stand out one moment longer; but come and accept of Jesus Christ in his own way, and then you shall be taken up at the last day, and be with him forever and ever; and sure this should make you desirous of being with that Jesus who has done so much for you, and is not interceding for you, and preparing mansions for you; where may we all arrive and sit down with Jesus to all eternity!
 
-Which God of his infinite mercy grant, &c
+Which God of his infinite mercy grant, etc.
