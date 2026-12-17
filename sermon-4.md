@@ -20,11 +20,11 @@ How such a general neglect of family-religion first began to overspread the Chri
 
 From which words, I shall beg leave to insist on these three things.
 
-I. First, That it is the duty of every governor of a family to take care, that not only he himself, but also that those committed to his charge, “serve the Lord.”
+1\. First, That it is the duty of every governor of a family to take care, that not only he himself, but also that those committed to his charge, “serve the Lord.”
 
-II. Secondly, I shall endeavor to show after what manner a governor and his household ought to serve the Lord. And,
+2\. Secondly, I shall endeavor to show after what manner a governor and his household ought to serve the Lord. And,
 
-III. Thirdly, I shall offer some motives, in order to excite all governors, with their respective households, to serve the Lord in the manner that shall be recommended.
+3\. Thirdly, I shall offer some motives, in order to excite all governors, with their respective households, to serve the Lord in the manner that shall be recommended.
 
 And First, I am to show that it is the duty of every governor of a family to take care, that not only he himself, but also that those committed to his charge, should serve the Lord.
 
@@ -74,7 +74,7 @@ I am aware but of one objection, that can, with any show of reason, be urged aga
 
 Abraham, no doubt, was a man of as great business as such objectors may be; but yet he would find time to command his household to serve the Lord. Nay, David was a king, and consequently had a great deal of business upon his hands; yet notwithstanding, he professes that he would walk in his house with a perfect heart. And, to instance but one more, holy Joshua was a person certainly engaged very much in temporal affairs; and yet he solemnly declares before all Israel, that as for him and his household, they would serve the Lord. And did persons but redeem their time, as Abraham, David, or Joshua did, they would no longer complain, that family duties kept them too long from the business of the world.
 
-III. But my Third and Last general head, under which I was to offer some motives, in order to excite all governors, with their respective households, to serve the Lord in the manner before recommended, I hope, will serve instead of a thousand arguments, to prove the weakness and folly of any such objection.
+3\. But my Third and Last general head, under which I was to offer some motives, in order to excite all governors, with their respective households, to serve the Lord in the manner before recommended, I hope, will serve instead of a thousand arguments, to prove the weakness and folly of any such objection.
 
 1\. And the first motive I shall mention is the duty of *gratitude*, which you that are governors of families owe to God. Your lot, every one must confess, is cast in a fair ground: providence hath given you a goodly heritage, above many of your fellow-creatures, and therefore, bout of a principle of gratitude, you ought to endeavor, as much as in you lies, to make every person of your respective households to call upon him as long as they live: not to mention, that the authority, with which God has invested you as parents and governors of families, is a talent committed to your trust, and which you are bound to improve to your Master's honor. In other things we find governors and parents can exercise lordship over their children and servants readily, and frequently enough can say to one, Go, and he goeth; and to another, Come, and he cometh; to a third, Do this, and he doeth it. And shall this power be so often employed in your own affairs, and never exerted in the things of God? Be astonished, O heavens, at this!
 
