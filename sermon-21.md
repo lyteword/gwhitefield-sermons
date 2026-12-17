@@ -16,11 +16,11 @@ Under these burdens, these heavy burdens, they are at a loss what to do whereby 
 
 From the words, my brethren, I have now read, I shall
 
-I. Show you who are the weary and heavy laden.
+1\. Show you who are the weary and heavy laden.
 
-II. Inquire what is meant by coming to Christ. And,
+2\. Inquire what is meant by coming to Christ. And,
 
-III. Conclude with exhorting you to accept of the invitation which the Lord Jesus Christ gives unto you to come unto him, with the assurance of finding rest.
+3\. Conclude with exhorting you to accept of the invitation which the Lord Jesus Christ gives unto you to come unto him, with the assurance of finding rest.
 
 *First*, I am to show you, who are the weary and heavy-laden.
 
