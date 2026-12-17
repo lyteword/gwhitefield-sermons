@@ -40,4 +40,4 @@ Which God of his infinite mercy grant!
 
 My brethren, let not these few words of exhortation be forgotten, but lay them up in your hearts, and remember they must be called over another day. I should have enlarged, but the duties of the day obliged me to forbear.
 
-Now, to God the Father, Son, and Holy Ghost, be all power, &c.
+Now, to God the Father, Son, and Holy Ghost, be all power, etc.
