@@ -38,6 +38,13 @@ Each sermon file includes:
 - Scripture reference
 - Full text of the sermon
 
+## **Textual Conventions**
+
+While the sermons remain faithful to George Whitefield's original text, a few minor formatting and typographical adjustments have been made for readability in Markdown:
+
+- **Modernized Abbreviations:** Archaic instances of `&c.` have been updated to the modern `etc.` convention.
+- **Numbering Conventions:** Roman numeral point markers have been modernized to Arabic numerals and are used sparingly—retained for brief sermon outlines while omitted from body paragraphs and transitions to minimize distraction.
+
 ## **Why Markdown?**
 
 - **Portability:** Easily viewed and edited across platforms
