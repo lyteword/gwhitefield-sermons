@@ -116,4 +116,4 @@ It is necessary that offenses should come, to try what is in our hearts, and whe
 
 Dare ye then to confess our blessed Master before men, and to shine as lights in the world, amidst a crooked and perverse generation? Let us not be content with following him afar off; for then we shall, as Peter did, soon deny him; but let us be altogether Christians, and let our speech, and all our actions declare to the world whose disciples we are, and that we have indeed “determined not to know any thing, save Jesus Christ, and him crucified.” Then, well will it be with us, and happy, unspeakably happy shall we be, even here; and what is infinitely better, when others that despised us, shall be calling for the mountains to fall on them, and the hills to cover them, we shall be exalted to sit down on the right-hand of God, and shine as the sun in the firmament, in the kingdom of our most adorable Redeemer, for ever and ever.
 
-Which God of his infinite mercy grant, &c.
+Which God of his infinite mercy grant, etc.

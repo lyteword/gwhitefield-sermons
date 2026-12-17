@@ -26,7 +26,7 @@ From the words thus explained, naturally arises this proposition, that no busine
 
 The truth of which I shall first show, and then make an application of it.
 
-I. *First* then, I am to prove, that no temporal business, though ever so important, can justify a neglect of true religion.
+*First* then, I am to prove, that no temporal business, though ever so important, can justify a neglect of true religion.
 
 By the word religion, I do not mean any set of moral virtues, any partial amendment of ourselves, or formal attendance on any outward duties whatsoever: but an application of Christ's whole and personal righteousness, made by faith to our hearts; a thorough real change of nature wrought in us by the invisible, yet powerful operation of the Holy Ghost, preserved and nourished in our souls by a constant use of all the means of grace, evidenced by a good life, and bringing forth the fruits of the Spirit.
 

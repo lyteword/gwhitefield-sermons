@@ -24,7 +24,7 @@ Such do greatly err, not knowing what the scriptures are, I shall, therefore,
 
 And *Secondly*, Lay down some directions for you to search them with advantage.
 
-I. I am to show, that it is every person's duty to search the Scriptures.
+I am to show, that it is every person's duty to search the Scriptures.
 
 By the Scriptures, I understand the law and the prophets, and those books which have in all ages been accounted canonical, and which make up that volume commonly called the Bible.
 

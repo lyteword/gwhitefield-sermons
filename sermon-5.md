@@ -18,7 +18,7 @@ That the Lord Jesus Christ doth invite the daughters of men to be his spouse; an
 
 I shall show,
 
-I. How Christ doth espouse himself unto the children, but, more especially, unto the daughters of men.
+How Christ doth espouse himself unto the children, but, more especially, unto the daughters of men.
 
 The Lord Jesus Christ, doth espouse himself unto the children of men, in the world, but the public solemnization of the marriage, is reserved until the last day; when his spouse shall be brought forth to him, in white robes, and a raiment of perfect righteousness, more rich and curious, my dear sisters, than any of your needle-work; and the marriage feast will be kept in his Father's house, in heaven, when they shall be received into the nearest and closest embraces of his love. The marriage knot is tied here, in which are included four things:
 
@@ -40,11 +40,11 @@ The Lord Jesus Christ when he first comes to you, finds you full of sin and poll
 
 *Fourthly*, There is a *mutual* *obligation* between Christ and his spouse. Christ obliges himself to love you here, he will not, indeed he never will leave you, he will protect you from the malice of the Pharisees of this generation, he will provide for you in all difficulties; he will live with you here, and at last he will take you to himself, to live with him forever. And you are engaged to him to be loving, loyal, faithful, obedient; and you are to stick close to him as long as you live; and then you will find yourselves to be married to the best advantage, both for soul and body, for time and for eternity.
 
-II. Christ doth invite all of you to be his spouse.
+Christ doth invite all of you to be his spouse.
 
 And it on this account that he sends forth his ministers to preach. It is this, that makes me thus come among you; that you would accept of this invitation, to which, in the name of the Lord Jesus Christ, I do call and entreat you to take him, on his own terms. He calls all of you, my sisters, whether elder or younger, whether married or unmarried, of higher degree, or of the meanest quality, the poorest servants, yea, the rabble of this world, as the world calls you, who are willing to be espoused unto the Lord Jesus Christ. I say, the poor are as welcome to be Christ's spouse as those that are rich. He regardeth not the rich more than the poor; he chose a mean virgin, espoused to a carpenter, to be his mother; and he chooseth and calleth all such to be his spouse; then be not discouraged at your being despised in the world; for if you are but loved by Christ, and espoused to him, it will be an over-sufficiency for all the trouble that you have met with here.
 
-III. Those who would be espoused unto Christ, must hearken, consider, and incline to his invitation, and forget even their father's house.
+Those who would be espoused unto Christ, must hearken, consider, and incline to his invitation, and forget even their father's house.
 
 Such as would be espoused unto Christ must hearken. “Hearken, O daughter.” Many amongst you, my sisters, stop their ears against the calls of the gospel; they shut their ears like the deaf adder, which will not hearken unto the voice of the charmer, though he charm never so wisely. You will not hearken unto the invitations of Christ; you can hearken unto the vanities of the world, and be delighted with the espousals of the world, but never think or are delighted with the espousals of Christ.
 

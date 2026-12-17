@@ -20,21 +20,21 @@ This is it which is meant, when we are told, “Abraham believed on the Lord, an
 
 I propose, through divine grace,
 
-I. To consider who we are to understand by the word Lord.
+1\. To consider who we are to understand by the word Lord.
 
-II. How the Lord is man's righteousness.
+2\. How the Lord is man's righteousness.
 
-III. I will consider some of the chief objections that are generally urged against this doctrine.
+3\. I will consider some of the chief objections that are generally urged against this doctrine.
 
-IV. I shall show some very ill consequences that flow naturally from denying this doctrine.
+4\. I shall show some very ill consequences that flow naturally from denying this doctrine.
 
-V. Shall conclude with an exhortation to all to come to Christ by faith, that they may be enabled to say with the prophet in the text, “The Lord our righteousness.”
+5\. Shall conclude with an exhortation to all to come to Christ by faith, that they may be enabled to say with the prophet in the text, “The Lord our righteousness.”
 
-I. I am to consider who we are to understand by the word Lord. The Lord our righteousness.
+I am to consider who we are to understand by the word Lord. The Lord our righteousness.
 
 If any Arians of Socinians are drawn by curiosity to hear what the babbler has to say, let them be ashamed of denying the divinity of that Lord, who has bought poor sinners with his precious blood. For the person mentioned in the text, under the character of the Lord, is Jesus Christ. Ver. 5, “Behold, the days come, saith the Lord, that I will raise unto David a righteous branch, a king shall reign and prosper, and shall execute judgment and justice in the earth. In his days (ver. 6) Judah shall be saved, and Israel shall dwell safely; and this is his name whereby he shall be called, The Lord our righteousness.” By the righteous branch, all agree, that we are to understand Jesus Christ. He it is that is called the Lord in our text. If so, if there were no other text in the Bible to prove the divinity of Christ, this is sufficient: for if the word Lord may properly belong to Jesus Christ, he must be God. And, as you have it in the margin of your Bibles, the word Lord is in the original Jehovah, which is the essential title of God himself. Come then, ye Arians, kiss the son of God, bow down before him, and honor him, even as ye honor the Father. Learn of the angels, those morning-stars, and worship him as truly God: for otherwise you are as much idolaters, as those that worship the Virgin Mary. And as for you Socinians, who say Christ was a mere man, and yet profess that he was your Savior, according to your own principles you are accursed: for, if Christ be a mere man, then he is only an arm of flesh: and it is written, “Cursed is he that trusteth on an arm of flesh.” But I would hope, there are no such monsters here; at least, that, after these considerations, they would be ashamed of broaching such monstrous absurdities any more. For it is plain, that, by the word Lord, we are to understand the Lord Jesus Christ, who here takes to himself the title Jehovah, and therefore must be very God of very God; or, as the Apostle devoutly expresses it, “God blessed for evermore.”
 
-II. How the Lord is to be man's righteousness, comes next to be considered.
+How the Lord is to be man's righteousness, comes next to be considered.
 
 And that is, in one word, by *Imputation*. For it pleased God, after he had made all things by the word of his power, to create man after his own image. And so infinite was the condescension of the high and lofty One, who inhabiteth eternity, that, although he might have insisted on the everlasting obedience of him and his posterity; yet he was pleased to oblige himself, by a covenant or agreement made with his own creatures, upon condition of an unsinning obedience, to give them immortality and eternal life. For when it is said, “The day thou eatest thereof, thou shalt surely die;” we may fairly infer, so long as he continued obedient, and did not eat thereof, he should surely live. The 3rd of Genesis gives us a full, but mournful account, how our first parents broke this covenant, and thereby stood in need of a better righteousness than their own, in order to procure their future acceptance with God. For what must they do? They were as much under a covenant of works as ever. And though, after their disobedience, they were without strength; yet they were obliged not only to do, but continue to do all things, and that too in the most perfect manner, which the Lord had required of them: and not only so, but to make satisfaction to God's infinitely offended justice, for the breach they had already been guilty of. Here then opens the amazing scene of *Divine* *Philanthropy*; I mean, God's love to man. For behold, what man could not do, Jesus Christ, the son of his Father's love, undertakes to do for him. And that God might be just in justifying the ungodly, though “he was in the form of God, and therefore thought it no robbery to be equal with God; yet he took upon him the form of a servant,” even human nature. In that nature he obeyed, and thereby fulfilled the whole moral law in our stead; and also died a painful death upon the cross, and thereby became a curse for, or instead of, those whom the Father had given to him. As God, he satisfied, at the same time that he obeyed and suffered as man; and, being God and man in one person, he wrought out a full, perfect, and sufficient righteousness for all to whom it was to be imputed.
 
@@ -42,7 +42,7 @@ Here then we see the meaning of the word righteousness. It implies the active as
 
 Many are the objections which the proud hearts of fallen men are continually urging against this wholesome, this divine, this soul saving doctrine. I come now,
 
-III. To answer some few of those which I think the most considerable.
+To answer some few of those which I think the most considerable.
 
 And, *First*, they say, because they would appear friends to morality, “That the doctrine of an imputed righteousness is “destructive of good works, and leads to licentiousness.”
 
@@ -80,7 +80,7 @@ But that is no consequence at all; for God may justly damn any man for omitting 
 
 Thus, I think, we have fairly answered these grand objections, which are generally urged against the doctrine of an *imputed* *righteousness*. Was I to stop here, I think I may say, “We are made more than conquerors through him that loved us.” But there is a way of arguing which I have always admired, because I have thought it always very convincing, by showing the *absurdities* that will follow from denying any particular proposition in dispute.
 
-IV. This is the next thing that was proposed. And never did greater or more absurdities flow from the denying any doctrine, than will flow from denying the doctrine of Christ's imputed righteousness.
+This is the next thing that was proposed. And never did greater or more absurdities flow from the denying any doctrine, than will flow from denying the doctrine of Christ's imputed righteousness.
 
 And *First*, if we deny this doctrine, we turn the truth, I mean the word of God, as much as we can, into a lie, and utterly subvert all those places of scripture which say that we are saved by grace; that it is not of works, lest any man should boast, that salvation is God's free gift, and that he who glorieth, must glory only in the Lord. For, if the whole personal righteousness of Jesus Christ be not the sole cause of my acceptance with God, if any work done by or foreseen in me, was in the least to be joined with it, or looked upon by God an in inducing, impulsive cause of acquitting my soul from guilt, then I have somewhat whereof I may glory in myself. Not boasting is excluded in the great work of our redemption; but that cannot be, if we are enemies to the doctrine of an imputed righteousness. It would be endless to enumerate how many texts of scripture must be false, if this doctrine be not true. Let it suffice to affirm in the general, that if we deny an imputed righteousness, we may as well deny a divine revelation all at once; for it is the alpha and omega, the beginning and the end of the book of God. We must either disbelieve that, or believe what the prophet has spoken in the text, “that the Lord is our righteousness.”
 
