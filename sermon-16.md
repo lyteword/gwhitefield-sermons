@@ -16,13 +16,13 @@ Therefore, if we do but consider into what state, and at how great a distance fr
 
 It is my design to lay down rules for the true keeping of that time of Christmas, which is now approaching.
 
-I. I shall show you when you may be said, not to observe this festival aright.
+1\. I shall show you when you may be said, not to observe this festival aright.
 
-II. I shall show you, when your observation and celebrating of this festival is done according to the glory of God, and to the true manner of keeping of it.
+2\. I shall show you, when your observation and celebrating of this festival is done according to the glory of God, and to the true manner of keeping of it.
 
-III. Shall conclude with an exhortation to all of you, high and low, rich and poor, one with another, to have a regard to your behavior at all times, but more especially, my dear brethren, on this solemn occasion.
+3\. Shall conclude with an exhortation to all of you, high and low, rich and poor, one with another, to have a regard to your behavior at all times, but more especially, my dear brethren, on this solemn occasion.
 
-I. My brethren, I am to show when your celebration of this festival is not of the right kind.
+1\. My brethren, I am to show when your celebration of this festival is not of the right kind.
 
 And *First*, you do not celebrate this aright, when you spend most of your time in cards, dice, or gaming of any sort.
 
@@ -48,7 +48,7 @@ Alas! many, instead of keeping this time as it ought to be, run into sin with gr
 
 Thus, my dear brethren, I have shown you who they are who do not observe this holy festival.
 
-II. I come now, in the second place, to show you, who they are who do rightly observe, and truly celebrate the birth of our Redeemer.
+2\. I come now, in the second place, to show you, who they are who do rightly observe, and truly celebrate the birth of our Redeemer.
 
 And I shall show you who they are in two particulars, directly opposite to the others; and then, my brethren, take your choice: you must choose the one or the other, there is no medium, you must either serve the Lord or Baal; and, therefore, my dear brethren, let me beg of you to consider,
 
