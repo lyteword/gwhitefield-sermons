@@ -108,4 +108,4 @@ I hope, that when you see how commonly it is neglected, neglected indeed, by man
 
 On the whole, may this grand care be awakened in those by whom it has been hitherto neglected: may it be revived in each of our minds. And that you may be encouraged to pursue it with greater cheerfulness, let me conclude with this comfortable thought, that in proportion to the necessity of the case, through the merits of Christ Jesus, is the provision which divine grace has made for our assistance. If you are disposed to sit down at Christ's feet, he will teach you by his word and Spirit. If you commit this precious jewel, which is your eternal all, into his hand, he will preserve it unto that day, and will then produce it richly adorned, and gloriously improved to his own honor, and to your everlasting joy.
 
-Which God of his infinite mercy grant, &c.
+Which God of his infinite mercy grant, etc.
