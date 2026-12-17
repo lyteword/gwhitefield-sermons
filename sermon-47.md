@@ -18,15 +18,15 @@ St. Paul had been showing, in the preceding chapter, that spiritual gifts were d
 
 But before I go any further, I shall inform you what the apostle means by charity; and that it, Love; if there is true love, there will be charity; there will be an endeavor to assist, help, and relieve according to that ability wherewith God has blessed us: and, since this is so much recommended by the apostle, let us see how valuable this charity is, and how commendable in all those who pursue it. I shall,
 
-I. Consider this blessing as relation to the bodies of men.
+1\. Consider this blessing as relation to the bodies of men.
 
-II. I shall show how much more valuable it is, when relating to the souls of men.
+2\. I shall show how much more valuable it is, when relating to the souls of men.
 
-III. Shall show you when your charity is of the right kind.
+3\. Shall show you when your charity is of the right kind.
 
-IV. Why this charity, or the grace of love, never faileth.
+4\. Why this charity, or the grace of love, never faileth.
 
-V. Shall conclude all, with an exhortation to high and low, rich and poor, one with another, to be found in the constant practice of this valuable and commendable duty.
+5\. Shall conclude all, with an exhortation to high and low, rich and poor, one with another, to be found in the constant practice of this valuable and commendable duty.
 
 *First*, I shall consider this duty, as relating to the bodies of men. And,
 
