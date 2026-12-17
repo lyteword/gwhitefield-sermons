@@ -108,4 +108,4 @@ Indeed, was there no other reward attended a thorough conversion, but that peace
 
 Which God of his infinite mercy grant, through Jesus Christ our Lord.
 
-To whom, &c.
+To whom, etc.
