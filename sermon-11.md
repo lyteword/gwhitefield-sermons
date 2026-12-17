@@ -68,4 +68,4 @@ And now, what shall I say more? To speak unto you, fathers, who have been in Chr
 
 “Be steadfast therefore, my brethren, be immovable.” Be not “ashamed of the gospel of Christ: for it is the power of God unto salvation.” Fear not man; fear not the contempt and revilings which you must meet with in the way of duty; for one of you shall chase a thousand; and two of you put ten thousand of your enemies to flight. And if you will be contented, through grace, to suffer for a short time here; I speak the truth in Christ, I lie not; then may ye hope, according to the blessed word of promise, that ye shall be exalted to sit down with the Son of Man, when he shall come in the glory of his Father, with his holy angels, to judgment hereafter. May Almighty God give every one of us such a measure of his grace, that we may not be of the number of those that draw back unto perdition, but of them that believe and endure unto the end, to the saving of our souls, through our Lord Jesus Christ.
 
-Which God, &c.
+Which God, etc.
