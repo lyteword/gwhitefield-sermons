@@ -18,9 +18,9 @@ The spirit of the world is hatred; that of Christ is love; the spirit of the wor
 
 From the words of my text, I shall show you,
 
-I. The necessity of receiving the spirit of Christ.
+1\. The necessity of receiving the spirit of Christ.
 
-II. Who Christ is, whose spirit you are to receive. And then
+2\. Who Christ is, whose spirit you are to receive. And then
 
 Shall conclude with an exhortation to all of you, high and low, rich and poor, to come unto the Lord Jesus Christ; and to beg that you may receive his spirit, so that you may not be reprobates.
 
