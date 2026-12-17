@@ -14,11 +14,11 @@ It was the amiable character of our blessed Redeemer, that “he went about doin
 
 I shall consider these words, “One thing is needful,” as a kind of aphorism, or wise and weighty sentence, which dropped from the mouth of our blessed Redeemer, and is evidently worthy of our most serious regard. I shall,
 
-I. Consider what we are to understand by “The one thing” here spoken of.
+1\. Consider what we are to understand by “The one thing” here spoken of.
 
-II. Show you what is intended, when it is said to be the one thing *needful*.
+2\. Show you what is intended, when it is said to be the one thing *needful*.
 
-III. I will show how justly it may be so represented, or prove that it is, indeed, the one thing needful. And then conclude with some reflections.
+3\. I will show how justly it may be so represented, or prove that it is, indeed, the one thing needful. And then conclude with some reflections.
 
 My friends, the words which are now before us, are to this day, as true, as they were seventeen hundred years ago. Set your hearts to attend to them. O that you may, by divine grace, be awakened to hear them with a due regard, and be so impressed with the plain and serious things which are now to be spoken, as you probably would, if I were speaking by your dying beds, and you had the near and lively view of eternity!
 
