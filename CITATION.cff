@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying historical work using these metadata."
+type: dataset
+title: "Sermons of George Whitefield (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/gwhitefield-sermons"
+url: "https://github.com/lyteword/gwhitefield-sermons"
+license: CC0-1.0
+keywords:
+  - sermons
+  - george-whitefield
+  - great-awakening
+  - markdown
+  - public-domain
+references:
+  - type: book
+    title: "The Works of the Reverend George Whitefield, M.A. (Volumes V-VI: Sermons)"
+    authors:
+      - family-names: "Whitefield"
+        given-names: "George"
+    editors:
+      - family-names: "Gillies"
+        given-names: "John"
+    year: 1771
+    publisher:
+      name: "Edward and Charles Dilly"
+      city: "London"
+    notes: "Core sermons originally published in Vols. V-VI of Whitefield's Works (1771-1772) and widely collected in 19th-century editions such as Sermons on Important Subjects (London: Thomas Tegg, 1828). CCEL LCCN BX9178.W52."
+  - type: book
+    title: "Eighteen Sermons Preached by the Late Rev. George Whitefield, A.M."
+    authors:
+      - family-names: "Whitefield"
+        given-names: "George"
+    editors:
+      - family-names: "Gifford"
+        given-names: "Andrew"
+    year: 1820
+    publisher:
+      name: "Printed for the publisher"
+      city: "Boston"
+    url: "https://archive.org/details/eighteensermonsp00whit_0/page/n3/mode/2up"
+    notes: "American reprint (295 pp.) of the 1771 London edition taken verbatim in shorthand by Joseph Gurney and revised by Andrew Gifford."
+  - type: data
+    title: "Selected Sermons of George Whitefield"
+    authors:
+      - family-names: "Whitefield"
+        given-names: "George"
+    publisher:
+      name: "Christian Classics Ethereal Library"
+      city: "Grand Rapids"
+    url: "https://www.ccel.org/ccel/w/whitefield/sermons/cache/sermons.txt"
